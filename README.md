@@ -12,7 +12,7 @@
 
 Mathematics and Computing student exploring algorithms, AI, mathematical modelling &amp; quantitative finance
 
-🌱 &nbsp;I'm currently learning **pandas, numpy and jupyter**  
+🌱 &nbsp;I'm currently learning **C++**  
 👯 &nbsp;I'm looking to collaborate on **open-source projects, hackathons &amp; ML/AI experiments**
 
 ### 🛠️ Tech Stack
